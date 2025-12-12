@@ -96,7 +96,7 @@ std::vector<Vertex> generateStarVertices(int spikes, float innerRadius, float ou
         vertices.push_back(Vertex{radius * (float)cos(angle), radius * (float)sin(angle), 0.0f, r,
                                   g, b, 0.0f, 0.0f});
         if (i % 2 != 0) {
-            vertices.push_back(Vertex{0.0f, 0.0f, 0.0f, r, g, b, 0.0f, 0.0f});
+            vertices.push_back(Vertex{0.0f, 0.0f, 0.0f, r*i, g, b, 0.0f, 0.0f});
         }
     }
     for (const auto& vertex : vertices) {
